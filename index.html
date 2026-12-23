@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sidebar</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <button class="sidebar-toggle" aria-label="open sidebar">
+      <i class="fas fa-bars"></i>
+    </button>
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h4 class="logo">coding addict</h4>
+        <button class="close-btn" aria-label="close sidebar">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <ul class="sidebar-links">
+        <li>
+          <a href="#home"><i class="fas fa-home"></i>home</a>
+        </li>
+        <li>
+          <a href="#about"><i class="fas fa-info-circle"></i>about</a>
+        </li>
+        <li>
+          <a href="#projects"><i class="fas fa-code"></i>projects</a>
+        </li>
+        <li>
+          <a href="#contact"><i class="fas fa-envelope"></i>contact</a>
+        </li>
+      </ul>
+      <ul class="social-icons">
+        <li>
+          <a href="https://www.facebook.com">
+            <i class="fab fa-facebook"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.twitter.com">
+            <i class="fab fa-twitter"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.behance.com">
+            <i class="fab fa-behance"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </li>
+      </ul>
+    </aside>
+    <main class="page" id="home">
+      <h1>sidebar project</h1>
+      <p>click the button on the top right to open the sidebar</p>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
